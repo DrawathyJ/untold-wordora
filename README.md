@@ -1,4 +1,4 @@
-# UNFILTERED (Wordora)
+# Untold Wordora
 
 A quiet journaling app with no likes or follower counts, just an "I relate" toggle. Built in my final year to learn Supabase Auth, Postgres RLS, and React in a real deployed app.
 
